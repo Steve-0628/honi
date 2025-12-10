@@ -37,7 +37,7 @@
 		"ts-node": "10.0.0",
 		"twemoji-parser": "13.1.0",
 		"uuid": "8.3.2",
-		"ws": "7.5.2"
+		"ws": "7.5.10"
 	},
 	"devDependencies": {
 		"@koa/router": "9.4.0",
